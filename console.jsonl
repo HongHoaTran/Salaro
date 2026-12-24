@@ -1,0 +1,133 @@
+{"level":"debug","message":"[vite] connected.","timestamp":1798102050626}
+{"level":"debug","message":"[vite] connected.","timestamp":1798102228745}
+{"level":"debug","message":"[vite] hot updated: /src/index.css","timestamp":1798102272710}
+{"level":"debug","message":"[vite] connected.","timestamp":1798102278604}
+{"level":"debug","message":"[vite] connected.","timestamp":1798102364642}
+{"level":"debug","message":"[vite] connected.","timestamp":1798102373607}
+{"level":"debug","message":"[vite] connected.","timestamp":1798102409845}
+{"level":"debug","message":"[vite] connected.","timestamp":1798102458456}
+{"level":"debug","message":"[vite] connected.","timestamp":1798102484222}
+{"level":"debug","message":"[vite] connected.","timestamp":1798102485028}
+{"level":"debug","message":"[vite] hot updated: /src/components/BalanceCards.tsx","timestamp":1798102540982}
+{"level":"debug","message":"[vite] hot updated: /src/index.css","timestamp":1798102540983}
+{"level":"debug","message":"[vite] hot updated: /src/components/BalanceCards.tsx","timestamp":1798102541305}
+{"level":"debug","message":"[vite] hot updated: /src/index.css","timestamp":1798102541305}
+{"level":"debug","message":"[vite] hot updated: /src/index.css","timestamp":1798102601265}
+{"level":"debug","message":"[vite] hot updated: /src/components/PayPanel.tsx","timestamp":1798102601266}
+{"level":"debug","message":"[vite] hot updated: /src/components/History.tsx","timestamp":1798102601266}
+{"level":"debug","message":"[vite] hot updated: /src/App.tsx","timestamp":1798102601266}
+{"level":"debug","message":"[vite] hot updated: /src/components/PayrollTable.tsx","timestamp":1798102601266}
+{"level":"debug","message":"[vite] hot updated: /src/components/BalanceCards.tsx","timestamp":1798102601266}
+{"level":"debug","message":"[vite] hot updated: /src/components/Header.tsx","timestamp":1798102601266}
+{"level":"debug","message":"[vite] hot updated: /src/index.css","timestamp":1798102601664}
+{"level":"debug","message":"[vite] hot updated: /src/components/PayPanel.tsx","timestamp":1798102601664}
+{"level":"debug","message":"[vite] hot updated: /src/components/History.tsx","timestamp":1798102601664}
+{"level":"debug","message":"[vite] hot updated: /src/App.tsx","timestamp":1798102601664}
+{"level":"debug","message":"[vite] hot updated: /src/components/PayrollTable.tsx","timestamp":1798102601664}
+{"level":"debug","message":"[vite] hot updated: /src/components/BalanceCards.tsx","timestamp":1798102601664}
+{"level":"debug","message":"[vite] hot updated: /src/components/Header.tsx","timestamp":1798102601664}
+{"level":"debug","message":"[vite] hot updated: /src/index.css","timestamp":1798102602197}
+{"level":"debug","message":"[vite] hot updated: /src/App.tsx","timestamp":1798102602197}
+{"level":"debug","message":"[vite] hot updated: /src/components/PayPanel.tsx","timestamp":1798102602197}
+{"level":"debug","message":"[vite] hot updated: /src/components/History.tsx","timestamp":1798102602197}
+{"level":"debug","message":"[vite] hot updated: /src/components/PayrollTable.tsx","timestamp":1798102602197}
+{"level":"debug","message":"[vite] hot updated: /src/components/BalanceCards.tsx","timestamp":1798102602197}
+{"level":"debug","message":"[vite] hot updated: /src/index.css","timestamp":1798102602225}
+{"level":"debug","message":"[vite] hot updated: /src/App.tsx","timestamp":1798102602225}
+{"level":"debug","message":"[vite] hot updated: /src/components/PayPanel.tsx","timestamp":1798102602225}
+{"level":"debug","message":"[vite] hot updated: /src/components/History.tsx","timestamp":1798102602226}
+{"level":"debug","message":"[vite] hot updated: /src/components/PayrollTable.tsx","timestamp":1798102602226}
+{"level":"debug","message":"[vite] hot updated: /src/components/BalanceCards.tsx","timestamp":1798102602226}
+{"level":"log","message":"[vite] server connection lost. Polling for restart...","timestamp":1798102602313}
+{"level":"log","message":"[vite] server connection lost. Polling for restart...","timestamp":1798102602562}
+{"level":"debug","message":"[vite] connected.","timestamp":1798102606608}
+{"level":"debug","message":"[vite] connected.","timestamp":1798102607497}
+{"level":"debug","message":"[vite] hot updated: /src/index.css","timestamp":1798102619219}
+{"level":"debug","message":"[vite] hot updated: /src/index.css","timestamp":1798102619543}
+{"level":"debug","message":"[vite] hot updated: /src/App.tsx","timestamp":1798102620544}
+{"level":"debug","message":"[vite] hot updated: /src/index.css","timestamp":1798102620544}
+{"level":"debug","message":"[vite] hot updated: /src/components/Header.tsx","timestamp":1798102620546}
+{"level":"debug","message":"[vite] hot updated: /src/index.css","timestamp":1798102620546}
+{"level":"debug","message":"[vite] hot updated: /src/App.tsx","timestamp":1798102620661}
+{"level":"debug","message":"[vite] hot updated: /src/index.css","timestamp":1798102620661}
+{"level":"debug","message":"[vite] hot updated: /src/components/Header.tsx","timestamp":1798102620663}
+{"level":"debug","message":"[vite] hot updated: /src/index.css","timestamp":1798102620663}
+{"level":"debug","message":"[vite] hot updated: /src/components/PayPanel.tsx","timestamp":1798102623145}
+{"level":"debug","message":"[vite] hot updated: /src/index.css","timestamp":1798102623146}
+{"level":"debug","message":"[vite] hot updated: /src/components/PayPanel.tsx","timestamp":1798102623314}
+{"level":"debug","message":"[vite] hot updated: /src/index.css","timestamp":1798102623314}
+{"level":"debug","message":"[vite] hot updated: /src/App.tsx","timestamp":1798102624487}
+{"level":"debug","message":"[vite] hot updated: /src/index.css","timestamp":1798102624487}
+{"level":"debug","message":"[vite] hot updated: /src/App.tsx","timestamp":1798102624826}
+{"level":"debug","message":"[vite] hot updated: /src/index.css","timestamp":1798102624826}
+{"level":"error","message":"Warning: You are calling ReactDOMClient.createRoot() on a container that has already been passed to createRoot() before. Instead, call root.render() on the existing root instead if you want to update it.","timestamp":1798102625998}
+{"level":"debug","message":"[vite] invalidate /src/main.tsx: Could not Fast Refresh (\"true\" export is incompatible). Learn more at https://github.com/vitejs/vite-plugin-react/tree/main/packages/plugin-react#consistent-components-exports","timestamp":1798102625998}
+{"level":"debug","message":"[vite] hot updated: /src/main.tsx","timestamp":1798102625999}
+{"level":"debug","message":"[vite] hot updated: /src/index.css","timestamp":1798102625999}
+{"level":"debug","message":"[vite] hot updated: /src/components/BalanceCards.tsx","timestamp":1798102626017}
+{"level":"debug","message":"[vite] hot updated: /src/index.css","timestamp":1798102626017}
+{"level":"error","message":"Warning: You are calling ReactDOMClient.createRoot() on a container that has already been passed to createRoot() before. Instead, call root.render() on the existing root instead if you want to update it.","timestamp":1798102626282}
+{"level":"debug","message":"[vite] invalidate /src/main.tsx: Could not Fast Refresh (\"true\" export is incompatible). Learn more at https://github.com/vitejs/vite-plugin-react/tree/main/packages/plugin-react#consistent-components-exports","timestamp":1798102626283}
+{"level":"debug","message":"[vite] hot updated: /src/main.tsx","timestamp":1798102626283}
+{"level":"debug","message":"[vite] hot updated: /src/index.css","timestamp":1798102626283}
+{"level":"debug","message":"[vite] hot updated: /src/components/BalanceCards.tsx","timestamp":1798102626300}
+{"level":"debug","message":"[vite] hot updated: /src/index.css","timestamp":1798102626300}
+{"level":"debug","message":"(previous line repeated 3× more)","timestamp":1798103036399}
+{"level":"debug","message":"[vite] hot updated: /src/components/PayPanel.tsx","timestamp":1798103036399}
+{"level":"debug","message":"[vite] hot updated: /src/components/History.tsx","timestamp":1798103036399}
+{"level":"debug","message":"[vite] hot updated: /src/components/BalanceCards.tsx","timestamp":1798103036399}
+{"level":"debug","message":"[vite] hot updated: /src/components/PayrollTable.tsx","timestamp":1798103036399}
+{"level":"debug","message":"[vite] hot updated: /src/App.tsx","timestamp":1798103036399}
+{"level":"debug","message":"[vite] hot updated: /src/components/Header.tsx","timestamp":1798103036399}
+{"level":"log","message":"[vite] server connection lost. Polling for restart...","timestamp":1798103036922}
+{"level":"debug","message":"[vite] hot updated: /src/components/Header.tsx","timestamp":1798103061312}
+{"level":"debug","message":"[vite] hot updated: /src/index.css","timestamp":1798103061312}
+{"level":"debug","message":"[vite] connected.","timestamp":1798103064678}
+{"level":"debug","message":"[vite] connected.","timestamp":1798103073795}
+{"level":"debug","message":"[vite] hot updated: /src/components/History.tsx","timestamp":1798103176310}
+{"level":"debug","message":"[vite] hot updated: /src/index.css","timestamp":1798103176311}
+{"level":"debug","message":"[vite] hot updated: /src/components/PayrollTable.tsx","timestamp":1798103176311}
+{"level":"debug","message":"[vite] hot updated: /src/App.tsx","timestamp":1798103176311}
+{"level":"debug","message":"[vite] hot updated: /src/components/BalanceCards.tsx","timestamp":1798103176311}
+{"level":"debug","message":"[vite] hot updated: /src/components/PayPanel.tsx","timestamp":1798103176311}
+{"level":"debug","message":"[vite] hot updated: /src/components/Header.tsx","timestamp":1798103176311}
+{"level":"debug","message":"[vite] hot updated: /src/components/History.tsx","timestamp":1798103177210}
+{"level":"debug","message":"[vite] hot updated: /src/index.css","timestamp":1798103177211}
+{"level":"debug","message":"[vite] hot updated: /src/components/PayrollTable.tsx","timestamp":1798103177211}
+{"level":"debug","message":"[vite] hot updated: /src/App.tsx","timestamp":1798103177211}
+{"level":"debug","message":"[vite] hot updated: /src/components/BalanceCards.tsx","timestamp":1798103177211}
+{"level":"debug","message":"[vite] hot updated: /src/components/PayPanel.tsx","timestamp":1798103177211}
+{"level":"log","message":"[vite] server connection lost. Polling for restart...","timestamp":1798103177211}
+{"level":"debug","message":"[vite] connected.","timestamp":1798103177322}
+{"level":"debug","message":"[vite] connected.","timestamp":1798103181015}
+{"level":"debug","message":"[vite] hot updated: /src/index.css","timestamp":1798103465409}
+{"level":"debug","message":"[vite] hot updated: /src/components/PayrollTable.tsx","timestamp":1798103465409}
+{"level":"debug","message":"[vite] hot updated: /src/components/Header.tsx","timestamp":1798103465409}
+{"level":"debug","message":"[vite] hot updated: /src/components/History.tsx","timestamp":1798103465409}
+{"level":"debug","message":"[vite] hot updated: /src/App.tsx","timestamp":1798103465409}
+{"level":"debug","message":"[vite] hot updated: /src/components/BalanceCards.tsx","timestamp":1798103465409}
+{"level":"debug","message":"[vite] hot updated: /src/components/PayPanel.tsx","timestamp":1798103465409}
+{"level":"debug","message":"[vite] connected.","timestamp":1798103468214}
+{"level":"debug","message":"[vite] hot updated: /src/index.css","timestamp":1798103471361}
+{"level":"debug","message":"[vite] hot updated: /src/components/PayrollTable.tsx","timestamp":1798103471361}
+{"level":"debug","message":"[vite] hot updated: /src/components/Header.tsx","timestamp":1798103471361}
+{"level":"debug","message":"[vite] hot updated: /src/components/History.tsx","timestamp":1798103471361}
+{"level":"debug","message":"[vite] hot updated: /src/App.tsx","timestamp":1798103471361}
+{"level":"debug","message":"[vite] hot updated: /src/components/BalanceCards.tsx","timestamp":1798103471361}
+{"level":"debug","message":"[vite] hot updated: /src/components/PayPanel.tsx","timestamp":1798103471361}
+{"level":"debug","message":"[vite] hot updated: /src/index.css","timestamp":1798103471660}
+{"level":"debug","message":"[vite] hot updated: /src/components/PayrollTable.tsx","timestamp":1798103471660}
+{"level":"debug","message":"[vite] hot updated: /src/components/Header.tsx","timestamp":1798103471660}
+{"level":"debug","message":"[vite] hot updated: /src/components/History.tsx","timestamp":1798103471660}
+{"level":"debug","message":"[vite] hot updated: /src/App.tsx","timestamp":1798103471660}
+{"level":"debug","message":"[vite] hot updated: /src/components/BalanceCards.tsx","timestamp":1798103471660}
+{"level":"debug","message":"[vite] hot updated: /src/components/PayPanel.tsx","timestamp":1798103471660}
+{"level":"debug","message":"[vite] connected.","timestamp":1798103474676}
+{"level":"debug","message":"[vite] hot updated: /src/App.tsx","timestamp":1798103525648}
+{"level":"debug","message":"[vite] hot updated: /src/index.css","timestamp":1798103525648}
+{"level":"debug","message":"[vite] hot updated: /src/App.tsx","timestamp":1798103525783}
+{"level":"debug","message":"[vite] hot updated: /src/index.css","timestamp":1798103525783}
+{"level":"debug","message":"(previous line repeated 2× more)","timestamp":1798103527376}
+{"level":"debug","message":"[vite] hot updated: /src/components/EmployeePage.tsx","timestamp":1798103527376}
+{"level":"debug","message":"(previous line repeated 2× more)","timestamp":1798103527731}
+{"level":"debug","message":"[vite] hot updated: /src/components/EmployeePage.tsx","timestamp":1798103527731}
